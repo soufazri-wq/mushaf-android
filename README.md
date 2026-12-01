@@ -35,7 +35,7 @@ https://github.com/soufazri-wq/mushaf-android/releases/latest/download/mushaf.ap
 
 | | |
 |---|---|
-| الإصدار | 1.0.0 |
+| الإصدار | 1.0.1 |
 | الحجم | 71MB |
 | المنصة | أندرويد 6.0 فأحدث |
 | الحزمة | com.mushaf.app |
